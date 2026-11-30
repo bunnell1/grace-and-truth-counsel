@@ -79,10 +79,9 @@ const counselingIssues = [
     title: "Anxiety Disorders (GAD, Panic, Phobias, Social Anxiety)",
     summary: "Excessive fear, worry, and avoidance. DSM categories describe symptom clusters; biblical counseling addresses the heart’s trust and desires.",
     dsm: "Anxiety Disorders",
-    furtherReading: [
-      { title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/", note: "John MacArthur" },
-      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/", note: "Wayne Mack" }
-    ],
+    furtherReading: [{ title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/", note: "John MacArthur" },
+      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/", note: "Wayne Mack" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis by Jenn Chen", url: "https://www.amazon.com/dp/1633423255" }],
     content: `
       <h2>Anxiety Disorders</h2>
       <p>DSM-5 anxiety disorders (Generalized Anxiety, Panic, Specific Phobia, Social Anxiety, etc.) describe clusters of excessive fear, worry, physical symptoms, and avoidance. Biblical counseling explores what the heart is trusting, fearing, or worshiping, while acknowledging that physical factors may contribute and warrant medical evaluation.</p>
@@ -324,12 +323,11 @@ const counselingIssues = [
     title: "Depressive Disorders",
     summary: "Persistent low mood, loss of interest, and related symptoms. Offer gospel hope amid real suffering.",
     dsm: "Depressive Disorders",
-    furtherReading: [
-      { title: "Someone I Know Is Grieving", url: "https://www.amazon.com/dp/B0CH8RTPRY", note: "Paul David Tripp" },
+    furtherReading: [{ title: "Someone I Know Is Grieving", url: "https://www.amazon.com/dp/B0CH8RTPRY", note: "Paul David Tripp" },
       { title: "Grief: Finding Hope Again", url: "https://www.amazon.com/dp/B089QWV275", note: "Paul David Tripp" },
       { title: "Out of the Blues", url: "https://www.amazon.com/Out-Blues-Dealing-Depression-Loneliness/dp/1885904592/", note: "Wayne Mack" },
-      { title: "Spiritual Depression", url: "https://www.amazon.com/Spiritual-Depression-Causes-Cure-Lloyd-Jones/dp/0802813879", note: "Martyn Lloyd-Jones" }
-    ],
+      { title: "Spiritual Depression", url: "https://www.amazon.com/Spiritual-Depression-Causes-Cure-Lloyd-Jones/dp/0802813879", note: "Martyn Lloyd-Jones" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis by Jenn Chen", url: "https://www.amazon.com/dp/1633423255" }],
     content: `
       <h2>Depressive Disorders</h2>
       <p>Major Depressive Disorder and related conditions involve persistent sadness, loss of pleasure, changes in sleep/appetite, and feelings of worthlessness. Biblical counsel offers the hope of Christ while being sensitive to real suffering and the body-soul connection. Medical evaluation is often appropriate.</p>
@@ -992,10 +990,9 @@ const counselingIssues = [
     title: "Obsessive-Compulsive and Related Disorders",
     summary: "Intrusive thoughts and repetitive behaviors. Address heart desires and trust in God’s control.",
     dsm: "Obsessive-Compulsive and Related Disorders",
-    furtherReading: [
-      { title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/", note: "John MacArthur" },
-      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/", note: "Wayne Mack" }
-    ],
+    furtherReading: [{ title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/", note: "John MacArthur" },
+      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/", note: "Wayne Mack" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis by Jenn Chen", url: "https://www.amazon.com/dp/1633423255" }],
     content: `
       <h2>Obsessive-Compulsive and Related Disorders</h2>
       <p>OCD involves obsessions (intrusive, unwanted thoughts) and compulsions (repetitive behaviors or mental acts). Biblical counseling explores the heart’s desire for certainty, control, or moral perfection while recognizing the distressing nature of the experience.</p>
@@ -1121,10 +1118,9 @@ const counselingIssues = [
     title: "Personality Disorders (Borderline, Narcissistic, Avoidant, etc.)",
     summary: "Pervasive patterns of thinking, relating, and behaving. Address heart motives and relational patterns with gospel truth.",
     dsm: "Personality Disorders",
-    furtherReading: [
-      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" }
-    ],
+    furtherReading: [{ title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis by Jenn Chen", url: "https://www.amazon.com/dp/1633423255" }],
     content: `
       <h2>Personality Disorders</h2>
       <p>DSM-5 personality disorders describe enduring patterns of inner experience and behavior that deviate markedly from cultural expectations and cause distress or impairment (e.g., Borderline, Narcissistic, Avoidant, Obsessive-Compulsive Personality). Biblical counseling looks beneath the label to heart motives, relational sin patterns, and the transforming power of the gospel.</p>
@@ -1414,10 +1410,9 @@ const counselingIssues = [
     title: "Substance-Related and Addictive Disorders",
     summary: "Bondage to substances or behaviors. Call to repentance, community, and gospel freedom.",
     dsm: "Substance-Related and Addictive Disorders",
-    furtherReading: [
-      { title: "Finally Free", url: "https://www.amazon.com/Finally-Free-Fighting-Purity-Power/dp/0310499232/", note: "Heath Lambert" },
-      { title: "The Heart of Addiction", url: "https://www.amazon.com/Heart-Addiction-Biblical-Perspective-ebook/dp/B00IZO6EMQ/", note: "Mark Shaw" }
-    ],
+    furtherReading: [{ title: "Finally Free", url: "https://www.amazon.com/Finally-Free-Fighting-Purity-Power/dp/0310499232/", note: "Heath Lambert" },
+      { title: "The Heart of Addiction", url: "https://www.amazon.com/Heart-Addiction-Biblical-Perspective-ebook/dp/B00IZO6EMQ/", note: "Mark Shaw" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis by Jenn Chen", url: "https://www.amazon.com/dp/1633423255" }],
     content: `
       <h2>Substance-Related and Addictive Disorders</h2>
       <p>Addiction involves compulsive use of substances or behaviors despite harmful consequences. Biblical counseling treats it as a form of idolatry and slavery from which Christ sets free, while supporting practical steps and community accountability.</p>
@@ -1531,10 +1526,9 @@ const counselingIssues = [
     title: "Trauma- and Stressor-Related Disorders (PTSD, Acute Stress)",
     summary: "Responses to overwhelming events. Comfort the suffering and address any resulting heart issues.",
     dsm: "Trauma- and Stressor-Related Disorders",
-    furtherReading: [
-      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
-      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/", note: "Heath Lambert" }
-    ],
+    furtherReading: [{ title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
+      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/", note: "Heath Lambert" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis by Jenn Chen", url: "https://www.amazon.com/dp/1633423255" }],
     content: `
       <h2>Trauma and Stressor-Related Disorders</h2>
       <p>PTSD and related conditions involve intrusive memories, avoidance, negative changes in mood/thinking, and hyperarousal following trauma. Biblical counseling offers the comfort of the God of all comfort while carefully addressing both suffering and any sinful responses that may have developed.</p>
