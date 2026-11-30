@@ -430,10 +430,11 @@ const counselingIssues = [
   },
 {
     id: "bipolar",
-    furtherReading: [{ title: "Eating Disorders", url: "https://www.amazon.com/dp/1934885495/", note: "Edward T. Welch" },
-      { title: "Table for Two", url: "https://www.amazon.com/Table-Two-Biblical-Counsel-Disorders/dp/1645070743", note: "David R. Dunham" },
+    furtherReading: [
+      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
       { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
-      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" }],
+      { title: "Descriptions and Prescriptions", url: "https://www.amazon.com/Descriptions-Prescriptions-Physician-Examines-Psychiatry/dp/194527011X", note: "Michael R. Emlet" }
+    ],
     title: "Bipolar and Related Disorders",
     summary: "Cycles of elevated and depressed mood. Coordinate with medical care while addressing heart responses.",
     dsm: "Bipolar and Related Disorders",
