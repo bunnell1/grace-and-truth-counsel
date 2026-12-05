@@ -31,6 +31,33 @@
     </nav>
   </div>
 </header>
+<div id="auth-modal" class="hidden" style="position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:300;display:flex;align-items:center;justify-content:center;padding:1rem;">
+  <div class="card" style="max-width:380px;width:100%;position:relative;">
+    <div id="auth-signin">
+      <h3 style="margin-top:0;">Sign in</h3>
+      <input type="email" id="si-email" class="search" placeholder="Email" style="margin:0.3rem 0;">
+      <input type="password" id="si-password" class="search" placeholder="Password" style="margin:0.3rem 0;">
+      <button class="btn" onclick="signIn()" style="margin-top:0.5rem;">Sign in</button>
+      <p style="margin-top:0.8rem;font-size:0.9rem;"><a href="#" onclick="showAuthForm('signup');return false;">Create account</a> · <a href="#" onclick="showAuthForm('forgot');return false;">Forgot password</a></p>
+    </div>
+    <div id="auth-signup" class="hidden">
+      <h3 style="margin-top:0;">Create account</h3>
+      <input type="text" id="su-name" class="search" placeholder="Name" style="margin:0.3rem 0;">
+      <input type="email" id="su-email" class="search" placeholder="Email" style="margin:0.3rem 0;">
+      <input type="password" id="su-password" class="search" placeholder="Password" style="margin:0.3rem 0;">
+      <button class="btn" onclick="signUp()" style="margin-top:0.5rem;">Create account</button>
+      <p style="margin-top:0.8rem;font-size:0.9rem;"><a href="#" onclick="showAuthForm('signin');return false;">Already have an account? Sign in</a></p>
+    </div>
+    <div id="auth-forgot" class="hidden">
+      <h3 style="margin-top:0;">Forgot password</h3>
+      <input type="email" id="fp-email" class="search" placeholder="Email" style="margin:0.3rem 0;">
+      <button class="btn" onclick="forgotPassword()" style="margin-top:0.5rem;">Send reset email</button>
+      <p style="margin-top:0.8rem;font-size:0.9rem;"><a href="#" onclick="showAuthForm('signin');return false;">Back to sign in</a></p>
+    </div>
+    <button class="icon-btn" style="position:absolute;top:0.6rem;right:0.6rem;" onclick="closeAuthModal()">✕</button>
+  </div>
+</div>
+
 
 <main>
   <h1>Growth Modules</h1>
