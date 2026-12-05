@@ -53,9 +53,12 @@ async function signUp() {
   const email = document.getElementById('su-email').value.trim();
   const password = document.getElementById('su-password').value;
   const name = document.getElementById('su-name').value.trim();
-  const { error } = await sb.auth.signUp({ email, password, options: { data: { name } } });
+  const { data, error } = await sb.auth.signUp({ email, password, options: { data: { name } } });
   if (error) { alert(error.message); return; }
-  alert('Check your email to confirm, then sign in.');
+  if (data.user) {
+    await sb.from('profiles').upsert({ id: data.user.id, display_name: name || null });
+  }
+  alert('Account created. You can sign in now.');
   showAuthForm('signin');
 }
 async function forgotPassword() {
