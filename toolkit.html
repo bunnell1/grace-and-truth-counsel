@@ -107,6 +107,8 @@ function showTool(t) {
     <div class="icon-row">
       <button class="icon-btn" title="Back" onclick="hideDetail()">←</button>
       <button class="icon-btn" title="Save" onclick="saveTool('${key}')">✓</button>
+      <button class="icon-btn" title="Save to account" onclick="saveToAccount('${key}', '${t.id}', '${t.title}')">☁</button>
+      <button class="icon-btn" title="My saved sheets" onclick="showSavedSheets()">☰</button>
       <button class="icon-btn" title="Download" onclick="downloadTool('${key}', '${t.title}')">↓</button>
       <button class="icon-btn" title="Upload" onclick="document.getElementById('upload-${t.id}').click()">↑</button>
       <input type="file" id="upload-${t.id}" accept=".json" style="display:none" onchange="uploadTool('${key}', this)">
@@ -143,6 +145,44 @@ function saveTool(key) {
   const data = collectForm(key);
   localStorage.setItem(key, JSON.stringify(data));
   alert('Saved on this device');
+}
+
+async function saveToAccount(key, issueId, title) {
+  if (!currentUser) { alert('Sign in to save to your account.'); return; }
+  const name = prompt('Name for this sheet:', title);
+  if (!name) return;
+  const data = collectForm(key);
+  const { error } = await sb.from('saved_sheets').insert({
+    user_id: currentUser.id,
+    name: name,
+    issue_id: issueId,
+    sections: data
+  });
+  if (error) { alert('Could not save: ' + error.message); return; }
+  alert('Saved to your account: ' + name);
+}
+
+async function showSavedSheets() {
+  if (!currentUser) { alert('Sign in to see your saved sheets.'); return; }
+  const { data, error } = await sb.from('saved_sheets').select('*').eq('user_id', currentUser.id).order('created_at', { ascending: false });
+  if (error || !data || !data.length) { alert('No saved sheets yet.'); return; }
+  const list = data.map(s => s.name + ' (' + new Date(s.created_at).toLocaleDateString() + ')').join('\n');
+  const choice = prompt('Your saved sheets:\n' + list + '\n\nEnter the name to load:');
+  if (!choice) return;
+  const sheet = data.find(s => s.name === choice);
+  if (sheet) loadSheet(sheet);
+}
+
+function loadSheet(sheet) {
+  const detail = document.getElementById('toolkit-detail');
+  Object.keys(sheet.sections || {}).forEach(id => {
+    const el = detail.querySelector('#' + id);
+    if (el) {
+      if (el.type === 'checkbox') el.checked = sheet.sections[id];
+      else el.value = sheet.sections[id];
+    }
+  });
+  alert('Loaded: ' + sheet.name);
 }
 
 function downloadTool(key, title) {
