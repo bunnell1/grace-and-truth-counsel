@@ -1,4 +1,4 @@
-const CACHE = "grace-truth-v3";
+const CACHE = "grace-truth-v4";
 
 self.addEventListener("install", () => self.skipWaiting());
 
