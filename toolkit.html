@@ -166,11 +166,38 @@ async function showSavedSheets() {
   if (!currentUser) { alert('Sign in to see your saved sheets.'); return; }
   const { data, error } = await sb.from('saved_sheets').select('*').eq('user_id', currentUser.id).order('created_at', { ascending: false });
   if (error || !data || !data.length) { alert('No saved sheets yet.'); return; }
-  const list = data.map(s => s.name + ' (' + new Date(s.created_at).toLocaleDateString() + ')').join('\n');
-  const choice = prompt('Your saved sheets:\n' + list + '\n\nEnter the name to load:');
-  if (!choice) return;
-  const sheet = data.find(s => s.name === choice);
-  if (sheet) loadSheet(sheet);
+  const detail = document.getElementById('toolkit-detail');
+  const list = data.map(s => `
+    <div class="module-card" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+      <div>
+        <strong>${s.name}</strong><br>
+        <span style="font-size:0.85rem;color:var(--muted);">${new Date(s.created_at).toLocaleDateString()}</span>
+      </div>
+      <div style="display:flex;gap:0.3rem;">
+        <button class="btn quiet" onclick="loadSheetById('${s.id}')">Load</button>
+        <button class="btn quiet" onclick="deleteSheet('${s.id}')">Delete</button>
+      </div>
+    </div>
+  `).join('');
+  detail.innerHTML = '<h2>My Saved Sheets</h2>' + list + '<button class="btn quiet" onclick="location.reload()" style="margin-top:1rem;">← Back</button>';
+}
+
+async function loadSheetById(id) {
+  const { data } = await sb.from('saved_sheets').select('*').eq('id', id).single();
+  if (data) {
+    const tool = toolkit.find(t => t.id === data.issue_id);
+    if (tool) {
+      showTool(tool);
+      setTimeout(() => loadSheet(data), 100);
+    }
+  }
+}
+
+async function deleteSheet(id) {
+  if (!confirm('Delete this sheet?')) return;
+  const { error } = await sb.from('saved_sheets').delete().eq('id', id);
+  if (error) { alert('Could not delete.'); return; }
+  showSavedSheets();
 }
 
 function loadSheet(sheet) {
