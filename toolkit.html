@@ -115,6 +115,31 @@ function showTool(t) {
     <p class="note" style="margin-top:0.8rem;">Sign in to save sheets to your account and access them from any device.</p>
   `;
 
+  setTimeout(function() {
+    if (window.currentUser) {
+      var row = detail.querySelector('.icon-row');
+      if (row && !row.querySelector('[title="Save to account"]')) {
+        var btn1 = document.createElement('button');
+        btn1.className = 'icon-btn';
+        btn1.title = 'Save to account';
+        btn1.innerHTML = '☁';
+        btn1.onclick = function() { saveToAccount(key, t.id, t.title); };
+        var btn2 = document.createElement('button');
+        btn2.className = 'icon-btn';
+        btn2.title = 'My saved sheets';
+        btn2.innerHTML = '☰';
+        btn2.onclick = showSavedSheets;
+        var saveBtn = row.querySelector('[title="Save"]');
+        if (saveBtn && saveBtn.nextSibling) {
+          row.insertBefore(btn2, saveBtn.nextSibling);
+          row.insertBefore(btn1, btn2);
+        }
+      }
+      var note = detail.querySelector('.note');
+      if (note && note.textContent.includes('Sign in to save')) note.style.display = 'none';
+    }
+  }, 500);
+
   Object.keys(saved).forEach(id => {
     const el = detail.querySelector('#' + id);
     if (el) {
