@@ -140,7 +140,7 @@ function showTool(t) {
       var note = detail.querySelector('.note');
       if (note && note.textContent.includes('Sign in to save')) note.style.display = 'none';
     }
-  }, 500);
+  }, 1500);
 
   Object.keys(saved).forEach(id => {
     const el = detail.querySelector('#' + id);
