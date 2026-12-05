@@ -16,12 +16,19 @@ async function initAuth() {
   trackLastViewed();
 }
 
-function updateAuthButton() {
+async function updateAuthButton() {
   const btn = document.getElementById('auth-btn');
   if (!btn) return;
   if (currentUser) {
-    btn.textContent = currentUser.email?.split('@')[0] || 'Account';
+    btn.textContent = 'Sign out';
     btn.onclick = signOut;
+    try {
+      const { data } = await sb.from('profiles').select('display_name').eq('id', currentUser.id).single();
+      const name = data?.display_name || currentUser.user_metadata?.name || 'Counselor';
+      document.querySelectorAll('h1').forEach(h1 => {
+        if (h1.textContent.includes('Welcome')) h1.textContent = 'Welcome, ' + name;
+      });
+    } catch (e) {}
   } else {
     btn.textContent = 'Sign in';
     btn.onclick = openAuthModal;
