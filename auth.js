@@ -44,8 +44,14 @@ function showAuthForm(which) {
 async function signIn() {
   const email = document.getElementById('si-email').value.trim();
   const password = document.getElementById('si-password').value;
-  const { error } = await sb.auth.signInWithPassword({ email, password });
+  const { data, error } = await sb.auth.signInWithPassword({ email, password });
   if (error) { alert(error.message); return; }
+  if (data.user) {
+    const name = data.user.user_metadata?.name;
+    if (name) {
+      await sb.from('profiles').upsert({ id: data.user.id, display_name: name });
+    }
+  }
   closeAuthModal();
   initAuth();
 }
