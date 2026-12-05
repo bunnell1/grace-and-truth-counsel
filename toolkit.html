@@ -107,25 +107,14 @@ function showTool(t) {
     <div class="icon-row">
       <button class="icon-btn" title="Back" onclick="hideDetail()">←</button>
       <button class="icon-btn" title="Save" onclick="saveTool('${key}')">✓</button>
-      <span id="account-buttons"></span>
       <button class="icon-btn" title="Download" onclick="downloadTool('${key}', '${t.title}')">↓</button>
       <button class="icon-btn" title="Upload" onclick="document.getElementById('upload-${t.id}').click()">↑</button>
       <input type="file" id="upload-${t.id}" accept=".json" style="display:none" onchange="uploadTool('${key}', this)">
       <button class="icon-btn" title="Clear" onclick="if(confirm('Clear this form?')) clearTool('${key}')">✕</button>
       <button class="icon-btn" title="Print" onclick="window.print()">⎙</button>
     </div>
-    <p id="account-note" class="note" style="margin-top:0.8rem;display:none;">Sign in to save sheets to your account and access them from any device.</p>
+    <p class="note" style="margin-top:0.8rem;">Sign in to save sheets to your account and access them from any device.</p>
   `;
-  
-  // Show account buttons if signed in
-  if (typeof currentUser !== 'undefined' && currentUser) {
-    document.getElementById('account-buttons').innerHTML = `
-      <button class="icon-btn" title="Save to account" onclick="saveToAccount('${key}', '${t.id}', '${t.title}')">☁</button>
-      <button class="icon-btn" title="My saved sheets" onclick="showSavedSheets()">☰</button>
-    `;
-  } else {
-    document.getElementById('account-note').style.display = 'block';
-  }
 
   Object.keys(saved).forEach(id => {
     const el = detail.querySelector('#' + id);
