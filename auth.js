@@ -4,10 +4,12 @@ const SUPABASE_KEY = 'sb_publishable_U511agudgV1tcFiEIIGbFg_EPDltBn3';
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
 let currentUser = null;
+window.currentUser = null;
 
 async function initAuth() {
   const { data: { session } } = await sb.auth.getSession();
   currentUser = session?.user || null;
+  window.currentUser = currentUser;
   updateAuthButton();
   if (currentUser) {
     loadFavorites();
