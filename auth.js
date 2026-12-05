@@ -158,4 +158,8 @@ function dismissWeekly() {
   if (box) box.classList.add('hidden');
 }
 
-document.addEventListener('DOMContentLoaded', initAuth);
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initAuth);
+} else {
+  initAuth();
+}
