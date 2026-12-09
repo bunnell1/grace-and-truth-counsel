@@ -102,7 +102,13 @@ function showModule(m) {
       m.furtherReading.map(b => `<li><a href="${b.url}" target="_blank" rel="noopener">${b.title}</a>${b.note ? ' — ' + b.note : ''}</li>`).join('') +
       '</ul>';
   }
+  document.title = m.title + ' | Growth Module | Grace & Truth Counsel';
+  let meta = document.querySelector('meta[name="description"]');
+  if (!meta) { meta = document.createElement('meta'); meta.name = 'description'; document.head.appendChild(meta); }
+  meta.content = 'Biblical counseling growth module: ' + m.title + '. Scripture, principles, and practical application for pastors and counselors.';
+
   detail.innerHTML = `
+    <p style="font-size:0.85rem;margin-bottom:1rem;"><a href="#" onclick="navigator.share ? navigator.share({title: document.title, url: location.href}) : navigator.clipboard.writeText(location.href).then(() => alert('Link copied')); return false;">Share this page</a></p>
     ${m.content || ''}
     ${reading}
     <h3>Your Notes</h3>
