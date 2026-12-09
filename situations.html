@@ -160,9 +160,15 @@ function showIssue(issue) {
   let content = issue.content || '';
   content = content.replace(/<h2>[\s\S]*?<\/h2>/i, '');
 
+  document.title = issue.title + ' | Biblical Counseling | Grace & Truth Counsel';
+  let meta = document.querySelector('meta[name="description"]');
+  if (!meta) { meta = document.createElement('meta'); meta.name = 'description'; document.head.appendChild(meta); }
+  meta.content = 'Biblical counseling for ' + issue.title.toLowerCase() + '. Scripture, principles, and practical tools for pastors and counselors.';
+
   detail.innerHTML = `
     <h2>${issue.title}</h2>
     <p>${issue.summary || ''}</p>
+    <p style="font-size:0.85rem;margin-bottom:1rem;"><a href="#" onclick="navigator.share ? navigator.share({title: document.title, url: location.href}) : navigator.clipboard.writeText(location.href).then(() => alert('Link copied')); return false;">Share this page</a></p>
     <div id="issue-content">${content}</div>
     ${reading}
     <div id="notes-block">
