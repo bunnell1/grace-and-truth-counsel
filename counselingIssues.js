@@ -4,9 +4,9 @@ const counselingIssues = [
     title: "Abuse",
     summary: "When someone is being harmed. Safety comes before insight.",
     furtherReading: [
-      { title: "The Heart of Domestic Abuse", url: "https://www.amazon.com/Heart-Domestic-Abuse-Solutions-Violence/dp/1936141272", note: "Chris Moles" },
-      { title: "Is It Abuse?", url: "https://www.amazon.com/Abuse-Biblical-Identifying-Domestic-Helping-ebook/dp/B08HSJ84QL", note: "Darby Strickland" },
-      { title: "Caring for Families Caught in Domestic Abuse", url: "https://www.amazon.com/Caring-Families-Caught-Domestic-Abuse/dp/1645072584", note: "Darby Strickland" }
+      { title: "The Heart of Domestic Abuse", url: "https://www.amazon.com/Heart-Domestic-Abuse-Solutions-Violence/dp/1936141272?tag=graceandtr0b1-20", note: "Chris Moles" },
+      { title: "Is It Abuse?", url: "https://www.amazon.com/Abuse-Biblical-Identifying-Domestic-Helping-ebook/dp/B08HSJ84QL?tag=graceandtr0b1-20", note: "Darby Strickland" },
+      { title: "Caring for Families Caught in Domestic Abuse", url: "https://www.amazon.com/Caring-Families-Caught-Domestic-Abuse/dp/1645072584?tag=graceandtr0b1-20", note: "Darby Strickland" }
     ],
     content: `
       <h2>Abuse</h2>
@@ -39,8 +39,8 @@ const counselingIssues = [
     summary: "Addressing sinful anger and righteous responses.",
     dsm: "May relate to various categories",
     furtherReading: [
-      { title: "Uprooting Anger", url: "https://www.amazon.com/Uprooting-Anger-Biblical-Common-Problem-ebook/dp/B01COCPKI8/", note: "Robert Jones" },
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" }
+      { title: "Uprooting Anger", url: "https://www.amazon.com/Uprooting-Anger-Biblical-Common-Problem-ebook/dp/B01COCPKI8/?tag=graceandtr0b1-20", note: "Robert Jones" },
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" }
     ],
     content: `
       <h2>Anger</h2>
@@ -79,10 +79,10 @@ const counselingIssues = [
     title: "Anxiety Disorders (GAD, Panic, Phobias, Social Anxiety)",
     summary: "Excessive fear, worry, and avoidance. DSM categories describe symptom clusters; biblical counseling addresses the heart’s trust and desires.",
     dsm: "Anxiety Disorders",
-    furtherReading: [{ title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/", note: "John MacArthur" },
-      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/", note: "Wayne Mack" },
-      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
-      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041", note: "Jenn Chen" }],
+    furtherReading: [{ title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/?tag=graceandtr0b1-20", note: "John MacArthur" },
+      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/?tag=graceandtr0b1-20", note: "Wayne Mack" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
+      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
     content: `
       <h2>Anxiety Disorders</h2>
       <p>DSM-5 anxiety disorders (Generalized Anxiety, Panic, Specific Phobia, Social Anxiety, etc.) describe clusters of excessive fear, worry, physical symptoms, and avoidance. Biblical counseling explores what the heart is trusting, fearing, or worshiping, while acknowledging that physical factors may contribute and warrant medical evaluation.</p>
@@ -120,8 +120,8 @@ const counselingIssues = [
     summary: "Helping parents respond wisely to a child’s anxiety with both compassion and biblical truth.",
     dsm: "Anxiety Disorders (pediatric)",
     furtherReading: [
-      { title: "A Student's Guide to Anxiety", url: "https://www.amazon.com/dp/1527104508", note: "Help for students" },
-      { title: "Helping Your Anxious Child", url: "https://www.amazon.com/Helping-Your-Anxious-Child-Worries-ebook/dp/B08741K8FX", note: "For parents" }
+      { title: "A Student's Guide to Anxiety", url: "https://www.amazon.com/dp/1527104508?tag=graceandtr0b1-20", note: "Help for students" },
+      { title: "Helping Your Anxious Child", url: "https://www.amazon.com/Helping-Your-Anxious-Child-Worries-ebook/dp/B08741K8FX?tag=graceandtr0b1-20", note: "For parents" }
     ],
     content: `
       <h2>Anxiety in Children & Teens</h2>
@@ -164,8 +164,8 @@ const counselingIssues = [
     summary: "Helping those wounded by churches or leaders process pain while remaining anchored in Christ and His true body.",
     dsm: "May relate to trauma or adjustment",
     furtherReading: [
-      { title: "Bully Pulpit", url: "https://www.amazon.com/dp/0310136385/", note: "Church hurt resource" },
-      { title: "After Church Hurt", url: "https://www.amazon.com/dp/B0GSH9VMGR", note: "Healing after church hurt" }
+      { title: "Bully Pulpit", url: "https://www.amazon.com/dp/0310136385/?tag=graceandtr0b1-20", note: "Church hurt resource" },
+      { title: "After Church Hurt", url: "https://www.amazon.com/dp/B0GSH9VMGR?tag=graceandtr0b1-20", note: "Healing after church hurt" }
     ],
     content: `
       <h2>Church Hurt & Spiritual Abuse</h2>
@@ -206,8 +206,8 @@ const counselingIssues = [
     summary: "Biblical principles for resolving conflict and pursuing peace.",
     dsm: "Relational issues",
     furtherReading: [
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" },
-      { title: "Pursuing Peace", url: "https://www.amazon.com/Pursuing-Peace-Christian-Handling-Conflicts/dp/1433530139/", note: "Robert Jones" }
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" },
+      { title: "Pursuing Peace", url: "https://www.amazon.com/Pursuing-Peace-Christian-Handling-Conflicts/dp/1433530139/?tag=graceandtr0b1-20", note: "Robert Jones" }
     ],
     content: `
       <h2>Conflict & Peacemaking</h2>
@@ -248,8 +248,8 @@ const counselingIssues = [
     summary: "Hiding the truth to protect an image or avoid a cost.",
     dsm: "May relate to relational categories",
     furtherReading: [
-      { title: "Deception: Letting Go of Lying", url: "https://www.amazon.com/dp/1629959200", note: "Lou Priolo" },
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" }
+      { title: "Deception: Letting Go of Lying", url: "https://www.amazon.com/dp/1629959200?tag=graceandtr0b1-20", note: "Lou Priolo" },
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" }
     ],
     content: `
       <h2>Deception & Lying</h2>
@@ -291,8 +291,8 @@ const counselingIssues = [
     title: "Decisions & God’s Will",
     summary: "Paralysis over a choice, and the fear of missing God’s will.",
     furtherReading: [
-      { title: "Just Do Something", url: "https://www.amazon.com/Just-Do-Something-Decision-Without/dp/0802411592", note: "Kevin DeYoung" },
-      { title: "Decision Making and the Will of God", url: "https://www.amazon.com/Decision-Making-Will-God-Alternative/dp/1590522052", note: "Garry Friesen" }
+      { title: "Just Do Something", url: "https://www.amazon.com/Just-Do-Something-Decision-Without/dp/0802411592?tag=graceandtr0b1-20", note: "Kevin DeYoung" },
+      { title: "Decision Making and the Will of God", url: "https://www.amazon.com/Decision-Making-Will-God-Alternative/dp/1590522052?tag=graceandtr0b1-20", note: "Garry Friesen" }
     ],
     content: `
       <h2>Decisions & God’s Will</h2>
@@ -324,12 +324,12 @@ const counselingIssues = [
     title: "Depressive Disorders",
     summary: "Persistent low mood, loss of interest, and related symptoms. Offer gospel hope amid real suffering.",
     dsm: "Depressive Disorders",
-    furtherReading: [{ title: "Someone I Know Is Grieving", url: "https://www.amazon.com/dp/B0CH8RTPRY", note: "Paul David Tripp" },
-      { title: "Grief: Finding Hope Again", url: "https://www.amazon.com/dp/B089QWV275", note: "Paul David Tripp" },
-      { title: "Out of the Blues", url: "https://www.amazon.com/Out-Blues-Dealing-Depression-Loneliness/dp/1885904592/", note: "Wayne Mack" },
-      { title: "Spiritual Depression", url: "https://www.amazon.com/Spiritual-Depression-Causes-Cure-Lloyd-Jones/dp/0802813879", note: "Martyn Lloyd-Jones" },
-      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
-      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041", note: "Jenn Chen" }],
+    furtherReading: [{ title: "Someone I Know Is Grieving", url: "https://www.amazon.com/dp/B0CH8RTPRY?tag=graceandtr0b1-20", note: "Paul David Tripp" },
+      { title: "Grief: Finding Hope Again", url: "https://www.amazon.com/dp/B089QWV275?tag=graceandtr0b1-20", note: "Paul David Tripp" },
+      { title: "Out of the Blues", url: "https://www.amazon.com/Out-Blues-Dealing-Depression-Loneliness/dp/1885904592/?tag=graceandtr0b1-20", note: "Wayne Mack" },
+      { title: "Spiritual Depression", url: "https://www.amazon.com/Spiritual-Depression-Causes-Cure-Lloyd-Jones/dp/0802813879?tag=graceandtr0b1-20", note: "Martyn Lloyd-Jones" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
+      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
     content: `
       <h2>Depressive Disorders</h2>
       <p>Major Depressive Disorder and related conditions involve persistent sadness, loss of pleasure, changes in sleep/appetite, and feelings of worthlessness. Biblical counsel offers the hope of Christ while being sensitive to real suffering and the body-soul connection. Medical evaluation is often appropriate.</p>
@@ -368,9 +368,9 @@ const counselingIssues = [
     title: "Divorce & Remarriage",
     summary: "A marriage ending, and the questions that follow.",
     furtherReading: [
-      { title: "Marriage, Divorce, and Remarriage", url: "https://www.amazon.com/Marriage-Divorce-Remarriage-Critical-Questions-ebook/dp/B073SGBWPL", note: "Jim Newheiser" },
-      { title: "Marriage, Divorce, and Remarriage in the Bible", url: "https://www.amazon.com/Marriage-Divorce-Remarriage-Bible-Jay/dp/0310511119", note: "Jay Adams" },
-      { title: "When Sinners Say I Do", url: "https://www.amazon.com/When-Sinners-Say-I-Do-ebook/dp/B004EHZVGI", note: "Dave Harvey" }
+      { title: "Marriage, Divorce, and Remarriage", url: "https://www.amazon.com/Marriage-Divorce-Remarriage-Critical-Questions-ebook/dp/B073SGBWPL?tag=graceandtr0b1-20", note: "Jim Newheiser" },
+      { title: "Marriage, Divorce, and Remarriage in the Bible", url: "https://www.amazon.com/Marriage-Divorce-Remarriage-Bible-Jay/dp/0310511119?tag=graceandtr0b1-20", note: "Jay Adams" },
+      { title: "When Sinners Say I Do", url: "https://www.amazon.com/When-Sinners-Say-I-Do-ebook/dp/B004EHZVGI?tag=graceandtr0b1-20", note: "Dave Harvey" }
     ],
     content: `
       <h2>Divorce & Remarriage</h2>
@@ -402,8 +402,8 @@ const counselingIssues = [
     title: "Doubt & Spiritual Dryness",
     summary: "When prayer feels empty and God seems far.",
     furtherReading: [
-      { title: "When I Don't Desire God", url: "https://www.amazon.com/When-Dont-Desire-God-Redesign/dp/1433543176", note: "John Piper" },
-      { title: "A Hunger for God", url: "https://www.amazon.com/Hunger-God-Redesign-Desiring-through/dp/1433537265", note: "John Piper" }
+      { title: "When I Don't Desire God", url: "https://www.amazon.com/When-Dont-Desire-God-Redesign/dp/1433543176?tag=graceandtr0b1-20", note: "John Piper" },
+      { title: "A Hunger for God", url: "https://www.amazon.com/Hunger-God-Redesign-Desiring-through/dp/1433537265?tag=graceandtr0b1-20", note: "John Piper" }
     ],
     content: `
       <h2>Doubt & Spiritual Dryness</h2>
@@ -432,10 +432,10 @@ const counselingIssues = [
   },
 {
     id: "bipolar",
-    furtherReading: [{ title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
-      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
-      { title: "Descriptions and Prescriptions", url: "https://www.amazon.com/Descriptions-Prescriptions-Physician-Examines-Psychiatry/dp/194527011X", note: "Michael R. Emlet" },
-      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041", note: "Jenn Chen" }],
+    furtherReading: [{ title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
+      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/?tag=graceandtr0b1-20", note: "Stuart Scott & Heath Lambert" },
+      { title: "Descriptions and Prescriptions", url: "https://www.amazon.com/Descriptions-Prescriptions-Physician-Examines-Psychiatry/dp/194527011X?tag=graceandtr0b1-20", note: "Michael R. Emlet" },
+      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
     title: "Bipolar and Related Disorders",
     summary: "Cycles of elevated and depressed mood. Coordinate with medical care while addressing heart responses.",
     dsm: "Bipolar and Related Disorders",
@@ -477,8 +477,8 @@ const counselingIssues = [
     summary: "School choice, homeschooling, and the pressure to get it right.",
     dsm: "May relate to adjustment or anxiety categories",
     furtherReading: [
-      { title: "Caring for the Souls of Children", url: "https://www.amazon.com/Caring-Souls-Children-Biblical-Counselors-ebook/dp/B08DV38KYG", note: "Amy Baker" },
-      { title: "Safeguards", url: "https://www.amazon.com/dp/164507286X", note: "Julie Lowe" }
+      { title: "Caring for the Souls of Children", url: "https://www.amazon.com/Caring-Souls-Children-Biblical-Counselors-ebook/dp/B08DV38KYG?tag=graceandtr0b1-20", note: "Amy Baker" },
+      { title: "Safeguards", url: "https://www.amazon.com/dp/164507286X?tag=graceandtr0b1-20", note: "Julie Lowe" }
     ],
     content: `
       <h2>Education & Homeschooling</h2>
@@ -518,8 +518,8 @@ const counselingIssues = [
     summary: "Wanting what another person has, and the resentment that follows.",
     dsm: "May relate to relational categories",
     furtherReading: [
-      { title: "Discontentment: Why Am I So Unhappy?", url: "https://www.amazon.com/dp/1596384131/", note: "Lou Priolo" },
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" }
+      { title: "Discontentment: Why Am I So Unhappy?", url: "https://www.amazon.com/dp/1596384131/?tag=graceandtr0b1-20", note: "Lou Priolo" },
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" }
     ],
     content: `
       <h2>Envy & Coveting</h2>
@@ -562,9 +562,9 @@ const counselingIssues = [
     summary: "Moving from the fear of others to the fear of the Lord and freedom in Christ.",
     dsm: "May relate to social anxiety or other categories",
     furtherReading: [
-      { title: "When People Are Big and God Is Small", url: "https://www.amazon.com/When-People-Are-Big-Small/dp/0875526004", note: "Edward Welch" },
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" },
-      { title: "Pleasing People", url: "https://www.amazon.com/Pleasing-People-How-approval-junkie-ebook/dp/B004PLNHIW", note: "Lou Priolo" }
+      { title: "When People Are Big and God Is Small", url: "https://www.amazon.com/When-People-Are-Big-Small/dp/0875526004?tag=graceandtr0b1-20", note: "Edward Welch" },
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" },
+      { title: "Pleasing People", url: "https://www.amazon.com/Pleasing-People-How-approval-junkie-ebook/dp/B004PLNHIW?tag=graceandtr0b1-20", note: "Lou Priolo" }
     ],
     content: `
       <h2>Fear of Man & People-Pleasing</h2>
@@ -604,8 +604,8 @@ const counselingIssues = [
     summary: "Moving from resentment to gospel-powered release.",
     dsm: "May relate to various categories",
     furtherReading: [
-      { title: "Unpacking Forgiveness", url: "https://www.amazon.com/Unpacking-Forgiveness-Biblical-Answers-Questions/dp/1581349807/", note: "Chris Brauns" },
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" }
+      { title: "Unpacking Forgiveness", url: "https://www.amazon.com/Unpacking-Forgiveness-Biblical-Answers-Questions/dp/1581349807/?tag=graceandtr0b1-20", note: "Chris Brauns" },
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" }
     ],
     content: `
       <h2>Forgiveness & Bitterness</h2>
@@ -646,8 +646,8 @@ const counselingIssues = [
     summary: "Walking with those who mourn, offering the comfort of the God of all comfort.",
     dsm: "May relate to adjustment or trauma-related categories",
     furtherReading: [
-      { title: "Out of the Blues", url: "https://www.amazon.com/Out-Blues-Dealing-Depression-Loneliness/dp/1885904592/", note: "Wayne Mack" },
-      { title: "Spiritual Depression", url: "https://www.amazon.com/Spiritual-Depression-Causes-Cure-Lloyd-Jones/dp/0802813879", note: "Martyn Lloyd-Jones" }
+      { title: "Out of the Blues", url: "https://www.amazon.com/Out-Blues-Dealing-Depression-Loneliness/dp/1885904592/?tag=graceandtr0b1-20", note: "Wayne Mack" },
+      { title: "Spiritual Depression", url: "https://www.amazon.com/Spiritual-Depression-Causes-Cure-Lloyd-Jones/dp/0802813879?tag=graceandtr0b1-20", note: "Martyn Lloyd-Jones" }
     ],
     content: `
       <h2>Grief & Loss</h2>
@@ -688,8 +688,8 @@ const counselingIssues = [
     summary: "Rooting identity in who God says we are rather than performance, feelings, or others’ opinions.",
     dsm: "May relate to various categories",
     furtherReading: [
-      { title: "Who Am I?", url: "https://www.amazon.com/Who-Am-I-Identity-Christ-ebook/dp/B007GIXRPE/", note: "Jerry Bridges" },
-      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/", note: "Heath Lambert" }
+      { title: "Who Am I?", url: "https://www.amazon.com/Who-Am-I-Identity-Christ-ebook/dp/B007GIXRPE/?tag=graceandtr0b1-20", note: "Jerry Bridges" },
+      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/?tag=graceandtr0b1-20", note: "Heath Lambert" }
     ],
     content: `
       <h2>Identity in Christ</h2>
@@ -729,8 +729,8 @@ const counselingIssues = [
     title: "Illness & Suffering",
     summary: "Chronic pain, a diagnosis, or a body that will not cooperate.",
     furtherReading: [
-      { title: "Suffering", url: "https://www.amazon.com/Suffering-Gospel-Hope-Doesnt-Sense-ebook/dp/B07GXW8132", note: "Paul David Tripp" },
-      { title: "When the Darkness Will Not Lift", url: "https://www.amazon.com/When-Darkness-Will-Not-Lift/dp/1581348762", note: "John Piper" }
+      { title: "Suffering", url: "https://www.amazon.com/Suffering-Gospel-Hope-Doesnt-Sense-ebook/dp/B07GXW8132?tag=graceandtr0b1-20", note: "Paul David Tripp" },
+      { title: "When the Darkness Will Not Lift", url: "https://www.amazon.com/When-Darkness-Will-Not-Lift/dp/1581348762?tag=graceandtr0b1-20", note: "John Piper" }
     ],
     content: `
       <h2>Illness & Suffering</h2>
@@ -762,8 +762,8 @@ const counselingIssues = [
     title: "In-Laws & Extended Family",
     summary: "Loyalty, boundaries, and peace with the family you married into.",
     furtherReading: [
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" },
-      { title: "When Sinners Say I Do", url: "https://www.amazon.com/When-Sinners-Say-I-Do-ebook/dp/B004EHZVGI", note: "Dave Harvey" }
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" },
+      { title: "When Sinners Say I Do", url: "https://www.amazon.com/When-Sinners-Say-I-Do-ebook/dp/B004EHZVGI?tag=graceandtr0b1-20", note: "Dave Harvey" }
     ],
     content: `
       <h2>In-Laws & Extended Family</h2>
@@ -795,8 +795,8 @@ const counselingIssues = [
     title: "Infertility & Childlessness",
     summary: "Longing for a child, and a wait that has no date.",
     furtherReading: [
-      { title: "Infertility: Comfort for Your Empty Arms and Heavy Heart", url: "https://www.amazon.com/Infertility-Comfort-Empty-Heavy-Heart-ebook/dp/B09QK13QQS", note: "Jennifer Huang" },
-      { title: "Holding On to Hope", url: "https://www.amazon.com/Holding-Hope-Pathway-through-Suffering/dp/1414312962", note: "Nancy Guthrie" }
+      { title: "Infertility: Comfort for Your Empty Arms and Heavy Heart", url: "https://www.amazon.com/Infertility-Comfort-Empty-Heavy-Heart-ebook/dp/B09QK13QQS?tag=graceandtr0b1-20", note: "Jennifer Huang" },
+      { title: "Holding On to Hope", url: "https://www.amazon.com/Holding-Hope-Pathway-through-Suffering/dp/1414312962?tag=graceandtr0b1-20", note: "Nancy Guthrie" }
     ],
     content: `
       <h2>Infertility & Childlessness</h2>
@@ -829,7 +829,7 @@ const counselingIssues = [
     summary: "The ache of being alone, and the God who draws near.",
     dsm: "May relate to adjustment or relational categories",
     furtherReading: [
-      { title: "Loneliness: Connecting with God and Others", url: "https://www.amazon.com/Loneliness-Connecting-Others-Resources-Biblical-ebook/dp/B0BZWBPHP3", note: "Lou Priolo" }
+      { title: "Loneliness: Connecting with God and Others", url: "https://www.amazon.com/Loneliness-Connecting-Others-Resources-Biblical-ebook/dp/B0BZWBPHP3?tag=graceandtr0b1-20", note: "Lou Priolo" }
     ],
     content: `
       <h2>Loneliness</h2>
@@ -869,8 +869,8 @@ const counselingIssues = [
 {
     id: "aging-parents",
     furtherReading: [
-      { title: "Making Good Return", url: "https://www.amazon.com/dp/B0CV4HC44Y", note: "Honoring aging parents" },
-      { title: "Between Life and Death", url: "https://www.amazon.com/Between-Life-Death-End-Life-ebook/dp/B07K52CS91", note: "End-of-life decisions" }
+      { title: "Making Good Return", url: "https://www.amazon.com/dp/B0CV4HC44Y?tag=graceandtr0b1-20", note: "Honoring aging parents" },
+      { title: "Between Life and Death", url: "https://www.amazon.com/Between-Life-Death-End-Life-ebook/dp/B07K52CS91?tag=graceandtr0b1-20", note: "End-of-life decisions" }
     ],
     title: "End-of-Life & Aging Parents",
     summary: "Caring for aging parents with wisdom, honor, and realistic limits.",
@@ -916,9 +916,9 @@ const counselingIssues = [
     summary: "Helping couples pursue unity, grace, and biblical roles.",
     dsm: "Relational issues",
     furtherReading: [
-      { title: "The Exemplary Husband", url: "https://www.amazon.com/Exemplary-Husband-Biblical-Perspective-ebook/dp/B08H5SG129", note: "Stuart Scott" },
-      { title: "Marriage Matters", url: "https://www.amazon.com/Marriage-Matters-Extraordinary-Through-Ordinary/dp/1935273612/", note: "Winston Smith" },
-      { title: "When Sinners Say I Do", url: "https://www.amazon.com/When-Sinners-Say-I-Do-ebook/dp/B004EHZVGI/", note: "Dave Harvey" }
+      { title: "The Exemplary Husband", url: "https://www.amazon.com/Exemplary-Husband-Biblical-Perspective-ebook/dp/B08H5SG129?tag=graceandtr0b1-20", note: "Stuart Scott" },
+      { title: "Marriage Matters", url: "https://www.amazon.com/Marriage-Matters-Extraordinary-Through-Ordinary/dp/1935273612/?tag=graceandtr0b1-20", note: "Winston Smith" },
+      { title: "When Sinners Say I Do", url: "https://www.amazon.com/When-Sinners-Say-I-Do-ebook/dp/B004EHZVGI/?tag=graceandtr0b1-20", note: "Dave Harvey" }
     ],
     content: `
       <h2>Marriage Conflict</h2>
@@ -958,8 +958,8 @@ const counselingIssues = [
     title: "Money & Debt",
     summary: "Fear, shame, and stewardship when money is tight or debt is heavy.",
     furtherReading: [
-      { title: "Redeeming Money", url: "https://www.amazon.com/Redeeming-Money-Reveals-Reorients-Hearts-ebook/dp/B07C7GTD8L", note: "Paul David Tripp" },
-      { title: "The Treasure Principle", url: "https://www.amazon.com/Treasure-Principle-Unlocking-Secret-Joyful/dp/1590525086", note: "Randy Alcorn" }
+      { title: "Redeeming Money", url: "https://www.amazon.com/Redeeming-Money-Reveals-Reorients-Hearts-ebook/dp/B07C7GTD8L?tag=graceandtr0b1-20", note: "Paul David Tripp" },
+      { title: "The Treasure Principle", url: "https://www.amazon.com/Treasure-Principle-Unlocking-Secret-Joyful/dp/1590525086?tag=graceandtr0b1-20", note: "Randy Alcorn" }
     ],
     content: `
       <h2>Money & Debt</h2>
@@ -991,10 +991,10 @@ const counselingIssues = [
     title: "Obsessive-Compulsive and Related Disorders",
     summary: "Intrusive thoughts and repetitive behaviors. Address heart desires and trust in God’s control.",
     dsm: "Obsessive-Compulsive and Related Disorders",
-    furtherReading: [{ title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/", note: "John MacArthur" },
-      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/", note: "Wayne Mack" },
-      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
-      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041", note: "Jenn Chen" }],
+    furtherReading: [{ title: "Anxious for Nothing", url: "https://www.amazon.com/Anxious-Nothing-Cares-Macarthur-Study/dp/1434702979/?tag=graceandtr0b1-20", note: "John MacArthur" },
+      { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/?tag=graceandtr0b1-20", note: "Wayne Mack" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
+      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
     content: `
       <h2>Obsessive-Compulsive and Related Disorders</h2>
       <p>OCD involves obsessions (intrusive, unwanted thoughts) and compulsions (repetitive behaviors or mental acts). Biblical counseling explores the heart’s desire for certainty, control, or moral perfection while recognizing the distressing nature of the experience.</p>
@@ -1034,8 +1034,8 @@ const counselingIssues = [
     summary: "The pain of a child who has pulled away, and faithfulness while you wait.",
     dsm: "May relate to adjustment, trauma, or relational categories",
     furtherReading: [
-      { title: "Alienation in the Bible", url: "https://www.amazon.com/Alienation-Bible-Reflections-Parental-Loss-ebook/dp/B0DX4BNSF4", note: "Reflections on parental loss" },
-      { title: "Dealing with Parental Alienation and Healing Through the Pain", url: "https://www.amazon.com/Exs-Ohs-Dealing-Parental-Alienation-ebook/dp/B07R3XYJ35", note: "Practical help for alienation" }
+      { title: "Alienation in the Bible", url: "https://www.amazon.com/Alienation-Bible-Reflections-Parental-Loss-ebook/dp/B0DX4BNSF4?tag=graceandtr0b1-20", note: "Reflections on parental loss" },
+      { title: "Dealing with Parental Alienation and Healing Through the Pain", url: "https://www.amazon.com/Exs-Ohs-Dealing-Parental-Alienation-ebook/dp/B07R3XYJ35?tag=graceandtr0b1-20", note: "Practical help for alienation" }
     ],
     content: `
       <h2>Parental Alienation</h2>
@@ -1078,8 +1078,8 @@ const counselingIssues = [
     summary: "Raising children as stewards, pointing them to Christ rather than controlling outcomes.",
     dsm: "May relate to relational or adjustment categories",
     furtherReading: [
-      { title: "Parenting", url: "https://www.amazon.com/Parenting-Gospel-Principles-Radically-Questions/dp/1433593602", note: "Paul Tripp" },
-      { title: "Shepherding a Child’s Heart", url: "https://www.amazon.com/Shepherding-Childs-Heart-Tedd-Tripp/dp/0966378601", note: "Tedd Tripp" }
+      { title: "Parenting", url: "https://www.amazon.com/Parenting-Gospel-Principles-Radically-Questions/dp/1433593602?tag=graceandtr0b1-20", note: "Paul Tripp" },
+      { title: "Shepherding a Child’s Heart", url: "https://www.amazon.com/Shepherding-Childs-Heart-Tedd-Tripp/dp/0966378601?tag=graceandtr0b1-20", note: "Tedd Tripp" }
     ],
     content: `
       <h2>Parenting</h2>
@@ -1120,10 +1120,10 @@ const counselingIssues = [
     title: "Personality Disorders (Borderline, Narcissistic, Avoidant, etc.)",
     summary: "Pervasive patterns of thinking, relating, and behaving. Address heart motives and relational patterns with gospel truth.",
     dsm: "Personality Disorders",
-    furtherReading: [{ title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" },
-      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
-      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041", note: "Jenn Chen" }],
+    furtherReading: [{ title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/?tag=graceandtr0b1-20", note: "Stuart Scott & Heath Lambert" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
+      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
     content: `
       <h2>Personality Disorders</h2>
       <p>DSM-5 personality disorders describe enduring patterns of inner experience and behavior that deviate markedly from cultural expectations and cause distress or impairment (e.g., Borderline, Narcissistic, Avoidant, Obsessive-Compulsive Personality). Biblical counseling looks beneath the label to heart motives, relational sin patterns, and the transforming power of the gospel.</p>
@@ -1163,8 +1163,8 @@ const counselingIssues = [
     summary: "A settled no to rightful authority, in a child or in an adult.",
     dsm: "May relate to relational or conduct categories",
     furtherReading: [
-      { title: "Authority Issues", url: "https://www.amazon.com/Authority-Issues-When-Hard-Being-ebook/dp/B08B11LQDR", note: "Robert Jones" },
-      { title: "Help! My Teen is Rebellious", url: "https://www.amazon.com/Rebellious-LifeLine-Mini-Book-Life-Line-Mini-Books/dp/1633420485", note: "A LifeLine mini-book" }
+      { title: "Authority Issues", url: "https://www.amazon.com/Authority-Issues-When-Hard-Being-ebook/dp/B08B11LQDR?tag=graceandtr0b1-20", note: "Robert Jones" },
+      { title: "Help! My Teen is Rebellious", url: "https://www.amazon.com/Rebellious-LifeLine-Mini-Book-Life-Line-Mini-Books/dp/1633420485?tag=graceandtr0b1-20", note: "A LifeLine mini-book" }
     ],
     content: `
       <h2>Rebellion</h2>
@@ -1207,8 +1207,8 @@ const counselingIssues = [
     summary: "A desire that does not define the person, and a call to holiness.",
     dsm: "May relate to identity or relational categories",
     furtherReading: [
-      { title: "Helping Students with Same-Sex Attraction", url: "https://www.amazon.com/Helping-Students-Same-Sex-Attraction-Guidance/dp/1945270713", note: "Mike McGarry" },
-      { title: "Homosexuality and the Bible: Outdated Advice or Words of Life?", url: "https://www.amazon.com/Homosexuality-Bible-Outdated-Advice-Words-ebook/dp/B06XT1XMWD", note: "Kevin DeYoung" }
+      { title: "Helping Students with Same-Sex Attraction", url: "https://www.amazon.com/Helping-Students-Same-Sex-Attraction-Guidance/dp/1945270713?tag=graceandtr0b1-20", note: "Mike McGarry" },
+      { title: "Homosexuality and the Bible: Outdated Advice or Words of Life?", url: "https://www.amazon.com/Homosexuality-Bible-Outdated-Advice-Words-ebook/dp/B06XT1XMWD?tag=graceandtr0b1-20", note: "Kevin DeYoung" }
     ],
     content: `
       <h2>Same-Sex Desire</h2>
@@ -1247,8 +1247,8 @@ const counselingIssues = [
     summary: "Addressing sexual brokenness with gospel hope, repentance, and practical freedom.",
     dsm: "May relate to impulse-control or other categories",
     furtherReading: [
-      { title: "Finally Free", url: "https://www.amazon.com/Finally-Free-Fighting-Purity-Power/dp/0310499232/", note: "Heath Lambert" },
-      { title: "Sexual Sanity for Men", url: "https://www.amazon.com/Sexual-Sanity-Men-Re-creating-Culture/dp/1936768992", note: "David White" }
+      { title: "Finally Free", url: "https://www.amazon.com/Finally-Free-Fighting-Purity-Power/dp/0310499232/?tag=graceandtr0b1-20", note: "Heath Lambert" },
+      { title: "Sexual Sanity for Men", url: "https://www.amazon.com/Sexual-Sanity-Men-Re-creating-Culture/dp/1936768992?tag=graceandtr0b1-20", note: "David White" }
     ],
     content: `
       <h2>Sexual Sin & Pornography</h2>
@@ -1289,8 +1289,8 @@ const counselingIssues = [
     summary: "Distinguishing true guilt from shame and applying the gospel of forgiveness.",
     dsm: "May relate to depressive or trauma categories",
     furtherReading: [
-      { title: "Shame Interrupted", url: "https://www.amazon.com/Shame-Interrupted-Lifts-Worthlessness-Rejection-ebook/dp/B007WWB990/", note: "Edward Welch" },
-      { title: "The Gospel for Real Life", url: "https://www.amazon.com/Gospel-Real-Life-Liberating-Power/dp/1576835073/", note: "Jerry Bridges" }
+      { title: "Shame Interrupted", url: "https://www.amazon.com/Shame-Interrupted-Lifts-Worthlessness-Rejection-ebook/dp/B007WWB990/?tag=graceandtr0b1-20", note: "Edward Welch" },
+      { title: "The Gospel for Real Life", url: "https://www.amazon.com/Gospel-Real-Life-Liberating-Power/dp/1576835073/?tag=graceandtr0b1-20", note: "Jerry Bridges" }
     ],
     content: `
       <h2>Shame & Guilt</h2>
@@ -1331,8 +1331,8 @@ const counselingIssues = [
     summary: "Biblical perspective on contentment, desire for marriage, and living faithfully in either state.",
     dsm: "Relational / life-stage",
     furtherReading: [
-      { title: "Redeeming Singleness", url: "https://www.amazon.com/Redeeming-Singleness-Storyline-Scripture-Affirms/dp/1433505886/", note: "Barry Danylak" },
-      { title: "The Meaning of Marriage", url: "https://www.amazon.com/Meaning-Marriage-Facing-Complexities-Commitment/dp/0525952470", note: "Timothy Keller" }
+      { title: "Redeeming Singleness", url: "https://www.amazon.com/Redeeming-Singleness-Storyline-Scripture-Affirms/dp/1433505886/?tag=graceandtr0b1-20", note: "Barry Danylak" },
+      { title: "The Meaning of Marriage", url: "https://www.amazon.com/Meaning-Marriage-Facing-Complexities-Commitment/dp/0525952470?tag=graceandtr0b1-20", note: "Timothy Keller" }
     ],
     content: `
       <h2>Singleness & Desire for Marriage</h2>
@@ -1373,8 +1373,8 @@ const counselingIssues = [
     summary: "The desire for children, the fear of it, and trusting God with the timing.",
     dsm: "May relate to adjustment or relational categories",
     furtherReading: [
-      { title: "Preparing for Motherhood", url: "https://www.amazon.com/Preparing-Motherhood-Inside-Scoop-Your-ebook/dp/B09QK1NMTG", note: "Jennifer Huang" },
-      { title: "Should We Get Married?", url: "https://www.amazon.com/dp/B088TSYY14", note: "A biblical look at readiness" }
+      { title: "Preparing for Motherhood", url: "https://www.amazon.com/Preparing-Motherhood-Inside-Scoop-Your-ebook/dp/B09QK1NMTG?tag=graceandtr0b1-20", note: "Jennifer Huang" },
+      { title: "Should We Get Married?", url: "https://www.amazon.com/dp/B088TSYY14?tag=graceandtr0b1-20", note: "A biblical look at readiness" }
     ],
     content: `
       <h2>Starting a Family</h2>
@@ -1413,10 +1413,10 @@ const counselingIssues = [
     title: "Substance-Related and Addictive Disorders",
     summary: "Bondage to substances or behaviors. Call to repentance, community, and gospel freedom.",
     dsm: "Substance-Related and Addictive Disorders",
-    furtherReading: [{ title: "Finally Free", url: "https://www.amazon.com/Finally-Free-Fighting-Purity-Power/dp/0310499232/", note: "Heath Lambert" },
-      { title: "The Heart of Addiction", url: "https://www.amazon.com/Heart-Addiction-Biblical-Perspective-ebook/dp/B00IZO6EMQ/", note: "Mark Shaw" },
-      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
-      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041", note: "Jenn Chen" }],
+    furtherReading: [{ title: "Finally Free", url: "https://www.amazon.com/Finally-Free-Fighting-Purity-Power/dp/0310499232/?tag=graceandtr0b1-20", note: "Heath Lambert" },
+      { title: "The Heart of Addiction", url: "https://www.amazon.com/Heart-Addiction-Biblical-Perspective-ebook/dp/B00IZO6EMQ/?tag=graceandtr0b1-20", note: "Mark Shaw" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
+      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
     content: `
       <h2>Substance-Related and Addictive Disorders</h2>
       <p>Addiction involves compulsive use of substances or behaviors despite harmful consequences. Biblical counseling treats it as a form of idolatry and slavery from which Christ sets free, while supporting practical steps and community accountability.</p>
@@ -1453,9 +1453,9 @@ const counselingIssues = [
 {
     id: "eating",
     furtherReading: [
-      { title: "Table for Two", url: "https://www.amazon.com/Table-Two-Biblical-Counsel-Disorders/dp/1645070743", note: "David R. Dunham" },
-      { title: "Eating Disorders: The Quest for Thinness", url: "https://www.amazon.com/dp/1934885495", note: "Edward T. Welch" },
-      { title: "A Teen's Guide to Eating Disorders", url: "https://www.amazon.com/Teens-Guide-Eating-Disorders-Struggle-ebook/dp/B0FNPQ89KN", note: "A guide for teens" }
+      { title: "Table for Two", url: "https://www.amazon.com/Table-Two-Biblical-Counsel-Disorders/dp/1645070743?tag=graceandtr0b1-20", note: "David R. Dunham" },
+      { title: "Eating Disorders: The Quest for Thinness", url: "https://www.amazon.com/dp/1934885495?tag=graceandtr0b1-20", note: "Edward T. Welch" },
+      { title: "A Teen's Guide to Eating Disorders", url: "https://www.amazon.com/Teens-Guide-Eating-Disorders-Struggle-ebook/dp/B0FNPQ89KN?tag=graceandtr0b1-20", note: "A guide for teens" }
     ],
     title: "Feeding and Eating Disorders",
     summary: "Distorted relationship with food, body, and control. Address heart desires and body stewardship.",
@@ -1497,8 +1497,8 @@ const counselingIssues = [
     title: "Technology & Distraction",
     summary: "The phone, wasted hours, and a mind that will not be still.",
     furtherReading: [
-      { title: "12 Ways Your Phone Is Changing You", url: "https://www.amazon.com/Ways-Your-Phone-Changing-You-ebook/dp/B01N6371LN", note: "Tony Reinke" },
-      { title: "Obsessed With Your Phone", url: "https://www.amazon.com/Obsessed-Your-Phone-Disconnecting-Connect-ebook/dp/B088GVJYQF", note: "Anthony Selvaggio" }
+      { title: "12 Ways Your Phone Is Changing You", url: "https://www.amazon.com/Ways-Your-Phone-Changing-You-ebook/dp/B01N6371LN?tag=graceandtr0b1-20", note: "Tony Reinke" },
+      { title: "Obsessed With Your Phone", url: "https://www.amazon.com/Obsessed-Your-Phone-Disconnecting-Connect-ebook/dp/B088GVJYQF?tag=graceandtr0b1-20", note: "Anthony Selvaggio" }
     ],
     content: `
       <h2>Technology & Distraction</h2>
@@ -1530,10 +1530,10 @@ const counselingIssues = [
     title: "Trauma- and Stressor-Related Disorders (PTSD, Acute Stress)",
     summary: "Responses to overwhelming events. Comfort the suffering and address any resulting heart issues.",
     dsm: "Trauma- and Stressor-Related Disorders",
-    furtherReading: [{ title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott & Heath Lambert" },
-      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/", note: "Heath Lambert" },
-      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255", note: "Jenn Chen" },
-      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041", note: "Jenn Chen" }],
+    furtherReading: [{ title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/?tag=graceandtr0b1-20", note: "Stuart Scott & Heath Lambert" },
+      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/?tag=graceandtr0b1-20", note: "Heath Lambert" },
+      { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
+      { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
     content: `
       <h2>Trauma and Stressor-Related Disorders</h2>
       <p>PTSD and related conditions involve intrusive memories, avoidance, negative changes in mood/thinking, and hyperarousal following trauma. Biblical counseling offers the comfort of the God of all comfort while carefully addressing both suffering and any sinful responses that may have developed.</p>
@@ -1572,8 +1572,8 @@ const counselingIssues = [
     title: "Work & Unemployment",
     summary: "Job loss, a long search, and the fear of not providing.",
     furtherReading: [
-      { title: "Financial Crisis", url: "https://www.amazon.com/Financial-Crisis-What-Bottom-Drops/dp/164507126X", note: "Jim Newheiser" },
-      { title: "What's Next?", url: "https://www.amazon.com/Whats-Next-Gods-Design-Change/dp/1597550248", note: "Chris Brauns" }
+      { title: "Financial Crisis", url: "https://www.amazon.com/Financial-Crisis-What-Bottom-Drops/dp/164507126X?tag=graceandtr0b1-20", note: "Jim Newheiser" },
+      { title: "What's Next?", url: "https://www.amazon.com/Whats-Next-Gods-Design-Change/dp/1597550248?tag=graceandtr0b1-20", note: "Chris Brauns" }
     ],
     content: `
       <h2>Work & Unemployment</h2>
@@ -1606,8 +1606,8 @@ const counselingIssues = [
     summary: "Sustaining long-term faithfulness without self-reliance or exhaustion.",
     dsm: "Burnout / adjustment",
     furtherReading: [
-      { title: "Zeal without Burnout", url: "https://www.amazon.com/dp/1784980218", note: "Christopher Ash" },
-      { title: "Dangerous Calling", url: "https://www.amazon.com/Dangerous-Calling-Confronting-Challenges-Questions/dp/1433599228", note: "Paul Tripp" }
+      { title: "Zeal without Burnout", url: "https://www.amazon.com/dp/1784980218?tag=graceandtr0b1-20", note: "Christopher Ash" },
+      { title: "Dangerous Calling", url: "https://www.amazon.com/Dangerous-Calling-Confronting-Challenges-Questions/dp/1433599228?tag=graceandtr0b1-20", note: "Paul Tripp" }
     ],
     content: `
       <h2>Work, Calling & Ministry Burnout</h2>
@@ -1650,8 +1650,8 @@ const counselingIssues = [
     summary: "Addressing anxiety rooted in the desire to control outcomes.",
     dsm: "Anxiety-related",
     furtherReading: [
-      { title: "Running Scared", url: "https://www.amazon.com/Running-Scared-Fear-Worry-Rest-ebook/dp/B003OIC968/", note: "Edward Welch" },
-      { title: "When I Am Afraid", url: "https://www.amazon.com/When-Am-Afraid-Step-Step/dp/1935273159/", note: "Edward Welch" }
+      { title: "Running Scared", url: "https://www.amazon.com/Running-Scared-Fear-Worry-Rest-ebook/dp/B003OIC968/?tag=graceandtr0b1-20", note: "Edward Welch" },
+      { title: "When I Am Afraid", url: "https://www.amazon.com/When-Am-Afraid-Step-Step/dp/1935273159/?tag=graceandtr0b1-20", note: "Edward Welch" }
     ],
     content: `
       <h2>Worry & Control</h2>
