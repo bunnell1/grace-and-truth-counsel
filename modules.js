@@ -4,9 +4,9 @@ const modules = [
     title: "Burnout & Compassion Fatigue",
     summary: "When bearing others’ burdens leaves you depleted.",
     furtherReading: [
-      { title: "Burnout: Resting in God's Fairness", url: "https://www.amazon.com/dp/1596386622", note: "Brad Hambrick" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" },
-      { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/", note: "Jay Adams" }
+      { title: "Burnout: Resting in God's Fairness", url: "https://www.amazon.com/dp/1596386622?tag=graceandtr0b1-20", note: "Brad Hambrick" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" },
+      { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/?tag=graceandtr0b1-20", note: "Jay Adams" }
     ],
     content: `
       <h2>Burnout & Compassion Fatigue</h2>
@@ -41,9 +41,9 @@ const modules = [
     title: "Listening Before Speaking",
     summary: "Entering the person’s story before applying God’s story.",
     furtherReading: [
-      { title: "Counseling: How to Counsel Biblically", url: "https://www.amazon.com/dp/0310141257", note: "John MacArthur and Wayne Mack" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" },
-      { title: "Learning to Listen", url: "https://www.amazon.com/Learning-Listen-Essential-Skills-Counselor-ebook/dp/B0F54BJGB4", note: "Essential Skills for the Counselor" }
+      { title: "Counseling: How to Counsel Biblically", url: "https://www.amazon.com/dp/0310141257?tag=graceandtr0b1-20", note: "John MacArthur and Wayne Mack" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" },
+      { title: "Learning to Listen", url: "https://www.amazon.com/Learning-Listen-Essential-Skills-Counselor-ebook/dp/B0F54BJGB4?tag=graceandtr0b1-20", note: "Essential Skills for the Counselor" }
     ],
     content: `
       <h2>Listening Before Speaking</h2>
@@ -76,8 +76,8 @@ const modules = [
     title: "When People Don’t Change",
     summary: "Faithfulness when visible progress is slow.",
     furtherReading: [
-      { title: "How People Change", url: "https://www.amazon.com/How-People-Change-Timothy-Lane-ebook/dp/B003NSC5EK", note: "Timothy S. Lane & Paul David Tripp" },
-      { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/", note: "Jay Adams" }
+      { title: "How People Change", url: "https://www.amazon.com/How-People-Change-Timothy-Lane-ebook/dp/B003NSC5EK?tag=graceandtr0b1-20", note: "Timothy S. Lane & Paul David Tripp" },
+      { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/?tag=graceandtr0b1-20", note: "Jay Adams" }
     ],
     content: `
       <h2>When People Don’t Change</h2>
@@ -110,9 +110,9 @@ const modules = [
     title: "A Simple Session Process",
     summary: "A practical framework for conducting a counseling session.",
     furtherReading: [
-      { title: "Counseling: How to Counsel Biblically", url: "https://www.amazon.com/dp/0310141257", note: "John MacArthur and Wayne Mack" },
-      { title: "The Christian Counselor's Manual", url: "https://www.amazon.com/dp/0310176107", note: "Jay Adams" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" }
+      { title: "Counseling: How to Counsel Biblically", url: "https://www.amazon.com/dp/0310141257?tag=graceandtr0b1-20", note: "John MacArthur and Wayne Mack" },
+      { title: "The Christian Counselor's Manual", url: "https://www.amazon.com/dp/0310176107?tag=graceandtr0b1-20", note: "Jay Adams" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" }
     ],
     content: `
       <h2>A Simple Session Process</h2>
@@ -147,8 +147,8 @@ const modules = [
     title: "Supervision & Medical Referral",
     summary: "Knowing your limits and seeking help wisely.",
     furtherReading: [
-      { title: "The Christian Counselor's Medical Desk Reference", url: "https://www.amazon.com/dp/1645072312/", note: "Charles Hodges" },
-      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/", note: "Heath Lambert" }
+      { title: "The Christian Counselor's Medical Desk Reference", url: "https://www.amazon.com/dp/1645072312/?tag=graceandtr0b1-20", note: "Charles Hodges" },
+      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/?tag=graceandtr0b1-20", note: "Heath Lambert" }
     ],
     content: `
       <h2>Supervision & Medical Referral</h2>
@@ -182,8 +182,8 @@ const modules = [
     title: "Guarding Your Own Heart",
     summary: "Protecting your soul while caring for others.",
     furtherReading: [
-      { title: "The Pastor as Counselor", url: "https://www.amazon.com/Pastor-Counselor-Foreword-Ed-Welch-ebook/dp/B08K3Q26KL", note: "David Powlison" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" }
+      { title: "The Pastor as Counselor", url: "https://www.amazon.com/Pastor-Counselor-Foreword-Ed-Welch-ebook/dp/B08K3Q26KL?tag=graceandtr0b1-20", note: "David Powlison" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" }
     ],
     content: `
       <h2>Guarding Your Own Heart</h2>
@@ -217,9 +217,9 @@ const modules = [
     title: "Handling Criticism & Difficult Sessions",
     summary: "Responding wisely when counseling is hard or opposed.",
     furtherReading: [
-      { title: "Pastors and Their Critics", url: "https://www.amazon.com/dp/1629957526", note: "Joel R. Beeke & Nick Thompson" },
-      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795", note: "Stuart Scott & Heath Lambert" },
-      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856", note: "Ken Sande" }
+      { title: "Pastors and Their Critics", url: "https://www.amazon.com/dp/1629957526?tag=graceandtr0b1-20", note: "Joel R. Beeke & Nick Thompson" },
+      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795?tag=graceandtr0b1-20", note: "Stuart Scott & Heath Lambert" },
+      { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" }
     ],
     content: `
       <h2>Handling Criticism & Difficult Sessions</h2>
@@ -253,8 +253,8 @@ const modules = [
     title: "Boundaries & After-Hours Care",
     summary: "Serving well without neglecting rest or family.",
     furtherReading: [
-      { title: "Do I Need Boundaries?", url: "https://www.amazon.com/Do-Need-Boundaries-Christian-Counselor-ebook/dp/B0FR52FWFY", note: "A Christian Counselor’s Guide" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" }
+      { title: "Do I Need Boundaries?", url: "https://www.amazon.com/Do-Need-Boundaries-Christian-Counselor-ebook/dp/B0FR52FWFY?tag=graceandtr0b1-20", note: "A Christian Counselor’s Guide" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" }
     ],
     content: `
       <h2>Boundaries & After-Hours Care</h2>
@@ -289,8 +289,8 @@ const modules = [
     title: "Asking Better Questions",
     summary: "Drawing out the heart without interrogating.",
     furtherReading: [
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" },
-      { title: "Learning to Listen", url: "https://www.amazon.com/Learning-Listen-Essential-Skills-Counselor-ebook/dp/B0F54BJGB4", note: "Essential skills" }
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" },
+      { title: "Learning to Listen", url: "https://www.amazon.com/Learning-Listen-Essential-Skills-Counselor-ebook/dp/B0F54BJGB4?tag=graceandtr0b1-20", note: "Essential skills" }
     ],
     content: `
       <h2>Asking Better Questions</h2>
@@ -324,8 +324,8 @@ const modules = [
     title: "Using Scripture in the Room",
     summary: "Choosing one passage and staying with it.",
     furtherReading: [
-      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/", note: "Heath Lambert" },
-      { title: "Seeing with New Eyes", url: "https://www.amazon.com/Seeing-New-Eyes-Counseling-Human/dp/087552608X", note: "David Powlison" }
+      { title: "A Theology of Biblical Counseling", url: "https://www.amazon.com/Theology-Biblical-Counseling-Doctrinal-Foundations-ebook/dp/B010R2U5AA/?tag=graceandtr0b1-20", note: "Heath Lambert" },
+      { title: "Seeing with New Eyes", url: "https://www.amazon.com/Seeing-New-Eyes-Counseling-Human/dp/087552608X?tag=graceandtr0b1-20", note: "David Powlison" }
     ],
     content: `
       <h2>Using Scripture in the Room</h2>
@@ -359,8 +359,8 @@ const modules = [
     title: "Homework That Fits",
     summary: "Assigning one step a person can actually do.",
     furtherReading: [
-      { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/", note: "Jay Adams" },
-      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071", note: "Paul Tripp" }
+      { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/?tag=graceandtr0b1-20", note: "Jay Adams" },
+      { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" }
     ],
     content: `
       <h2>Homework That Fits</h2>
@@ -394,8 +394,8 @@ const modules = [
     title: "Ending Well",
     summary: "When to close, and how to leave the person with Christ.",
     furtherReading: [
-      { title: "The Christian Counselor's Manual", url: "https://www.amazon.com/dp/0310176107", note: "Jay Adams" },
-      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott and Heath Lambert" }
+      { title: "The Christian Counselor's Manual", url: "https://www.amazon.com/dp/0310176107?tag=graceandtr0b1-20", note: "Jay Adams" },
+      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/?tag=graceandtr0b1-20", note: "Stuart Scott and Heath Lambert" }
     ],
     content: `
       <h2>Ending Well</h2>
@@ -430,8 +430,8 @@ const modules = [
     title: "When You’re Stuck",
     summary: "Slow progress, resistance, medical complexity, and the limits of your own experience.",
     furtherReading: [
-      { title: "How People Change", url: "https://www.amazon.com/How-People-Change-Timothy-Lane-ebook/dp/B003NSC5EK", note: "Timothy Lane and Paul Tripp" },
-      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/", note: "Stuart Scott and Heath Lambert" }
+      { title: "How People Change", url: "https://www.amazon.com/How-People-Change-Timothy-Lane-ebook/dp/B003NSC5EK?tag=graceandtr0b1-20", note: "Timothy Lane and Paul Tripp" },
+      { title: "Counseling the Hard Cases", url: "https://www.amazon.com/Counseling-Hard-Cases-Illustrating-Sufficiency/dp/1433685795/?tag=graceandtr0b1-20", note: "Stuart Scott and Heath Lambert" }
     ],
     content: `
       <h2>When You’re Stuck</h2>
