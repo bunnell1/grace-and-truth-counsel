@@ -8,6 +8,7 @@ const counselingIssues = [
       { title: "Is It Abuse?", url: "https://www.amazon.com/Abuse-Biblical-Identifying-Domestic-Helping-ebook/dp/B08HSJ84QL?tag=graceandtr0b1-20", note: "Darby Strickland" },
       { title: "Caring for Families Caught in Domestic Abuse", url: "https://www.amazon.com/Caring-Families-Caught-Domestic-Abuse/dp/1645072584?tag=graceandtr0b1-20", note: "Darby Strickland" }
     ],
+    video: "https://www.youtube.com/embed/zwTpy-vXUCw",
     content: `
       <h2>Abuse</h2>
       <p>Abuse is the use of power to harm. Biblical counseling tells the truth about it, protects the person in danger, and does not treat oppression as an ordinary conflict.</p>
