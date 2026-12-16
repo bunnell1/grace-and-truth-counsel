@@ -8,6 +8,7 @@ const modules = [
       { title: "Instruments in the Redeemer’s Hands", url: "https://www.amazon.com/Instruments-Redeemers-Hands-People-Change/dp/0875526071?tag=graceandtr0b1-20", note: "Paul Tripp" },
       { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/?tag=graceandtr0b1-20", note: "Jay Adams" }
     ],
+    video: "https://www.youtube.com/embed/RqF6N4xY4ew",
     content: `
       <h2>Burnout & Compassion Fatigue</h2>
       <p>Caring for souls is costly. Galatians 6:2 calls us to bear one another’s burdens, yet we are finite. When rest, spiritual nourishment, and boundaries are neglected, compassion can turn to exhaustion.</p>
