@@ -80,6 +80,7 @@ const modules = [
       { title: "How People Change", url: "https://www.amazon.com/How-People-Change-Timothy-Lane-ebook/dp/B003NSC5EK?tag=graceandtr0b1-20", note: "Timothy S. Lane & Paul David Tripp" },
       { title: "How to Help People Change", url: "https://www.amazon.com/How-Help-People-Change-Four-Step-ebook/dp/B003TFE8K6/?tag=graceandtr0b1-20", note: "Jay Adams" }
     ],
+    video: "https://www.youtube.com/embed/zETpk_hSNOM",
     content: `
       <h2>When People Don’t Change</h2>
       <p>Counselors can be tempted to measure their worth by a counselee’s progress. Scripture calls us to faithfulness and to leave the results with God.</p>
