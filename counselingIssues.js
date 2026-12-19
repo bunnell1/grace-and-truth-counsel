@@ -84,6 +84,7 @@ const counselingIssues = [
       { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/?tag=graceandtr0b1-20", note: "Wayne Mack" },
       { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
       { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
+    video: "https://www.youtube.com/embed/AzLdpvdx_xg",
     content: `
       <h2>Anxiety Disorders</h2>
       <p>DSM-5 anxiety disorders (Generalized Anxiety, Panic, Specific Phobia, Social Anxiety, etc.) describe clusters of excessive fear, worry, physical symptoms, and avoidance. Biblical counseling explores what the heart is trusting, fearing, or worshiping, while acknowledging that physical factors may contribute and warrant medical evaluation.</p>
@@ -996,6 +997,7 @@ const counselingIssues = [
       { title: "Courage: Fighting Fear with Fear", url: "https://www.amazon.com/Courage-Fighting-Fear-Wayne-Mack/dp/1596389265/?tag=graceandtr0b1-20", note: "Wayne Mack" },
       { title: "Biblical Counseling and Mental Disorder Diagnosis", url: "https://www.amazon.com/dp/1633423255?tag=graceandtr0b1-20", note: "Jenn Chen" },
       { title: "Mental Health Diagnoses: A Biblical Evaluation for Counselors", url: "https://www.amazon.com/dp/1967495041?tag=graceandtr0b1-20", note: "Jenn Chen" }],
+    video: "https://www.youtube.com/embed/AzLdpvdx_xg",
     content: `
       <h2>Obsessive-Compulsive and Related Disorders</h2>
       <p>OCD involves obsessions (intrusive, unwanted thoughts) and compulsions (repetitive behaviors or mental acts). Biblical counseling explores the heart’s desire for certainty, control, or moral perfection while recognizing the distressing nature of the experience.</p>
