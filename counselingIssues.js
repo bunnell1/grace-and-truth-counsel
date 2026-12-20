@@ -573,6 +573,7 @@ const counselingIssues = [
       <p>The fear of man is a snare. When approval or avoidance of conflict controls decisions, biblical counseling redirects the heart to the fear of the Lord and identity in Christ.</p>
       <div class="verse">“The fear of man lays a snare, but whoever trusts in the Lord is safe.” — Proverbs 29:25</div>
       <div class="verse">“Am I now seeking the approval of man, or of God?” — Galatians 1:10</div>
+      <div class="verse">“Bondservants, obey your earthly masters with fear and trembling, with a sincere heart, as you would Christ… rendering service with a good will as to the Lord and not to man.” — Ephesians 6:5-8</div>
       <h3>Biblical Principles</h3>
       <ul>
         <li>The fear of the Lord is the beginning of wisdom and true freedom.</li>
