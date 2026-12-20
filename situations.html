@@ -166,6 +166,10 @@ function showIssue(issue) {
 
   let content = issue.content || '';
   content = content.replace(/<h2>[\s\S]*?<\/h2>/i, '');
+  // Make verse references hover links
+  content = content.replace(/([1-3]?\s?[A-Za-z]+\s+\d+:\d+(?:-\d+)?)/g, function(match) {
+    return '<span class="verse-link" data-ref="' + match + '" style="color:var(--accent);text-decoration:underline;cursor:pointer;">' + match + '</span>';
+  });
 
   document.title = issue.title + ' | Biblical Counseling | Grace & Truth Counsel';
   let meta = document.querySelector('meta[name="description"]');
@@ -358,5 +362,39 @@ if (initialId) {
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9de6e6cd333742f1872533ffae3e8719"}'></script><!-- End Cloudflare Web Analytics -->
+<div id="verse-tip" style="display:none;position:fixed;max-width:320px;background:#FFFCF8;color:#1C1C1C;border:1px solid #e0d6c6;border-left:3px solid #8d4e2b;border-radius:8px;padding:0.7rem 0.9rem;box-shadow:0 8px 24px rgba(0,0,0,0.12);z-index:1000;font-size:0.9rem;line-height:1.4;"></div>
+<script>
+const verseCache = {};
+document.addEventListener('mouseover', async function(e) {
+  const el = e.target.closest('.verse-link');
+  if (!el) return;
+  const tip = document.getElementById('verse-tip');
+  const ref = el.dataset.ref;
+  tip.style.display = 'block';
+  tip.style.left = (e.clientX + 12) + 'px';
+  tip.style.top = (e.clientY + 12) + 'px';
+  tip.innerHTML = '<em>Loading…</em>';
+  if (verseCache[ref]) { tip.innerHTML = verseCache[ref]; return; }
+  try {
+    const { data } = await sb.functions.invoke('passage', { body: { q: ref } });
+    const text = (data && data.passages && data.passages[0] && data.passages[0].text) || '';
+    verseCache[ref] = text ? '<strong>' + ref + '</strong><br>' + text : ref;
+    tip.innerHTML = verseCache[ref];
+  } catch (err) {
+    tip.innerHTML = ref;
+  }
+});
+document.addEventListener('mouseout', function(e) {
+  if (e.target.closest('.verse-link')) {
+    document.getElementById('verse-tip').style.display = 'none';
+  }
+});
+document.addEventListener('click', function(e) {
+  const el = e.target.closest('.verse-link');
+  if (el) {
+    window.open('https://www.esv.org/' + encodeURIComponent(el.dataset.ref), '_blank');
+  }
+});
+</script>
 </body>
 </html>
