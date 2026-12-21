@@ -125,6 +125,7 @@ const counselingIssues = [
       { title: "A Student's Guide to Anxiety", url: "https://www.amazon.com/dp/1527104508?tag=graceandtr0b1-20", note: "Help for students" },
       { title: "Helping Your Anxious Child", url: "https://www.amazon.com/Helping-Your-Anxious-Child-Worries-ebook/dp/B08741K8FX?tag=graceandtr0b1-20", note: "For parents" }
     ],
+    video: "https://www.youtube.com/embed/JLBdIo8U1wo",
     content: `
       <h2>Anxiety in Children & Teens</h2>
       <p>Parents often feel helpless when a child struggles with anxiety. Biblical counseling equips parents to offer both comfort and gentle redirection toward trust in God, while remaining aware of possible medical factors.</p>
