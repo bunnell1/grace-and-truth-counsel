@@ -170,6 +170,7 @@ const counselingIssues = [
       { title: "Bully Pulpit", url: "https://www.amazon.com/dp/0310136385/?tag=graceandtr0b1-20", note: "Church hurt resource" },
       { title: "After Church Hurt", url: "https://www.amazon.com/dp/B0GSH9VMGR?tag=graceandtr0b1-20", note: "Healing after church hurt" }
     ],
+    video: "https://www.youtube.com/embed/pwDpUggZPLc",
     content: `
       <h2>Church Hurt & Spiritual Abuse</h2>
       <p>Wounds inflicted by those who claim Christ’s name are especially painful. Biblical counseling acknowledges real harm, calls for justice where appropriate, and points to the true Shepherd who never fails.</p>
