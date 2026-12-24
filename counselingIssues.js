@@ -213,6 +213,7 @@ const counselingIssues = [
       { title: "The Peacemaker", url: "https://www.amazon.com/Peacemaker-Biblical-Resolving-Personal-Conflict/dp/0801064856?tag=graceandtr0b1-20", note: "Ken Sande" },
       { title: "Pursuing Peace", url: "https://www.amazon.com/Pursuing-Peace-Christian-Handling-Conflicts/dp/1433530139/?tag=graceandtr0b1-20", note: "Robert Jones" }
     ],
+    video: "https://www.youtube.com/embed/Mpf3xLHHhek",
     content: `
       <h2>Conflict & Peacemaking</h2>
       <p>Conflict is inevitable in a fallen world. Biblical counseling equips people to pursue peace through humility, truth-telling, forgiveness, and the gospel.</p>
